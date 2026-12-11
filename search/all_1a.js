@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['version_5fcheck_2epy_0',['version_check.py',['../version__check_8py.html',1,'']]]
+  ['usage_0',['Usage',['../md_docs_2getting__started.html#autotoc_md30',1,'']]],
+  ['utilities_1',['Utilities',['../md_docs_2getting__started.html#autotoc_md39',1,'']]],
+  ['utility_20functions_2',['Utility Functions',['../index.html#autotoc_md45',1,'']]],
+  ['utils_2epy_3',['utils.py',['../utils_8py.html',1,'']]]
 ];

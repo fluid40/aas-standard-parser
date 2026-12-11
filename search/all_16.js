@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['readme_2emd_0',['README.md',['../README_8md.html',1,'']]],
-  ['reference_20helpers_1',['Reference Helpers',['../md_docs_2getting__started.html#autotoc_md35',1,'']]],
-  ['reference_5fhelpers_2epy_2',['reference_helpers.py',['../reference__helpers_8py.html',1,'']]],
-  ['resources_3',['📚 Resources',['../index.html#autotoc_md46',1,'']]]
+  ['parser_0',['Parser',['../md_docs_2getting__started.html#autotoc_md31',1,'AAS Parser'],['../index.html',1,'AAS standard Parser'],['../md_docs_2getting__started.html#autotoc_md33',1,'AID Parser'],['../md_docs_2getting__started.html#autotoc_md34',1,'AIMC Parser'],['../md_docs_2getting__started.html#autotoc_md32',1,'Submodel Parser']]],
+  ['parsers_1',['Parsers',['../md_docs_2getting__started.html#autotoc_md26',1,'Available Parsers'],['../index.html#autotoc_md44',1,'Core Parsers']]],
+  ['parsing_2',['Comprehensive AAS Submodel Parsing',['../index.html#autotoc_md43',1,'']]]
 ];

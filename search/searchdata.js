@@ -1,9 +1,9 @@
 var indexSectionsWithContent =
 {
-  0: "012345678_acdefghijmoprstuv📚📝🚀",
+  0: "0123456789_acdefghijmoprstuv📚📝🚀",
   1: "acdet",
   2: "_acdegmrstuv",
-  3: "012345678acdfghijoprsu📚📝🚀"
+  3: "0123456789acdfghijoprsu📚📝🚀"
 };
 
 var indexSectionNames =

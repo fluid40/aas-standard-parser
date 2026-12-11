@@ -1,7 +1,10 @@
 var searchData=
 [
-  ['changelog_0',['📝 Changelog',['../md_docs_2CHANGELOG.html',1,'']]],
-  ['collection_20helpers_1',['Collection Helpers',['../md_docs_2getting__started.html#autotoc_md34',1,'']]],
-  ['comprehensive_20aas_20submodel_20parsing_2',['Comprehensive AAS Submodel Parsing',['../index.html#autotoc_md42',1,'']]],
-  ['core_20parsers_3',['Core Parsers',['../index.html#autotoc_md43',1,'']]]
+  ['aas_20parser_0',['AAS Parser',['../md_docs_2getting__started.html#autotoc_md31',1,'']]],
+  ['aas_20standard_20parser_1',['AAS standard Parser',['../index.html',1,'']]],
+  ['aas_20submodel_20parsing_2',['Comprehensive AAS Submodel Parsing',['../index.html#autotoc_md43',1,'']]],
+  ['aid_20parser_3',['AID Parser',['../md_docs_2getting__started.html#autotoc_md33',1,'']]],
+  ['aimc_20parser_4',['AIMC Parser',['../md_docs_2getting__started.html#autotoc_md34',1,'']]],
+  ['available_20helpers_5',['Available Helpers',['../md_docs_2getting__started.html#autotoc_md27',1,'']]],
+  ['available_20parsers_6',['Available Parsers',['../md_docs_2getting__started.html#autotoc_md26',1,'']]]
 ];

@@ -1,8 +1,5 @@
 var searchData=
 [
-  ['standard_20parser_0',['AAS standard Parser',['../index.html',1,'']]],
-  ['started_1',['🚀 Getting Started',['../md_docs_2getting__started.html',1,'']]],
-  ['submodel_20json_20helper_2',['Submodel JSON Helper',['../md_docs_2getting__started.html#autotoc_md36',1,'']]],
-  ['submodel_20parser_3',['Submodel Parser',['../md_docs_2getting__started.html#autotoc_md31',1,'']]],
-  ['submodel_20parsing_4',['Comprehensive AAS Submodel Parsing',['../index.html#autotoc_md42',1,'']]]
+  ['reference_20helpers_0',['Reference Helpers',['../md_docs_2getting__started.html#autotoc_md36',1,'']]],
+  ['resources_1',['📚 Resources',['../index.html#autotoc_md47',1,'']]]
 ];
