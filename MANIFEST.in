@@ -1,0 +1,4 @@
+include aas_standard_parser/py.typed
+recursive-include aas_standard_parser *.json *.yml
+recursive-include tests *.py *.json *.pdf *.png
+recursive-include docs *.md

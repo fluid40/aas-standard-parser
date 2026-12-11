@@ -1,5 +1,9 @@
 # 📝 Changelog
 
+## [0.8.9] - 2026-12-11
+
+* 🧹Chore: Publish inline type information with the PEP 561 `py.typed` marker.
+
 ## [0.8.8] - 2026-11-26
 
 * 🚀Improvement: Add specific asset ids to Descriptor parsing
